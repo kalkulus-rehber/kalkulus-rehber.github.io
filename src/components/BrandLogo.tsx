@@ -3,7 +3,7 @@ interface BrandLogoProps {
 }
 
 /**
- * Kalkülüs Rehberi — Seçenek 1 (Kitap & İntegral) brand mark.
+ * Kalkülüs Rehber — Seçenek 1 (Kitap & İntegral) brand mark.
  */
 export function BrandLogo({ className = 'brand-logo-svg' }: BrandLogoProps) {
   return (

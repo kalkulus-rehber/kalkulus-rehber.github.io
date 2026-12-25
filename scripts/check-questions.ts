@@ -405,7 +405,7 @@ for (const [qid, trIdx] of trStats.quizMap) {
   }
 }
 
-console.log('=== Kalkülüs Rehberi (TR / EN) Doğrulama Özeti ===');
+console.log('=== Kalkülüs Rehber (TR / EN) Doğrulama Özeti ===');
 console.log(
   `TR: ${trStats.chapters} bölüm, ${trStats.topics} konu, ${trStats.worked} örnek, ${trStats.tryIt} kendini-dene, ${trStats.practice} bölüm tekrarı, ${trStats.quiz} quiz (toplam ${trStats.totalItems})`,
 );

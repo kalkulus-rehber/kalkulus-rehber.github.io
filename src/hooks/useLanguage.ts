@@ -4,8 +4,8 @@ import type { Language } from '../types/curriculum';
 const STORAGE_KEY = 'kalkulus-rehberi-lang';
 
 const TITLES: Record<Language, string> = {
-  tr: 'Kalkülüs Rehberi — Etkileşimli Genel Matematik 1 Çalışma Rehberi',
-  en: 'Calculus Guide (Kalkülüs Rehberi) — Interactive Calculus I Study Guide',
+  tr: 'Kalkülüs Rehber — Etkileşimli Genel Matematik 1 Çalışma Rehberi',
+  en: 'Calculus Guide (Kalkülüs Rehber) — Interactive Calculus I Study Guide',
 };
 
 function readInitialLanguage(): Language {

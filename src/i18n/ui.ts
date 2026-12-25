@@ -118,8 +118,8 @@ export interface UIStrings {
 }
 
 const TR: UIStrings = {
-  brandName: 'Kalkülüs Rehberi',
-  brandAriaLabel: 'Kalkülüs Rehberi ana sayfa',
+  brandName: 'Kalkülüs Rehber',
+  brandAriaLabel: 'Kalkülüs Rehber ana sayfa',
   switchLangAria: 'Switch language to English',
   switchToDark: 'Koyu temaya geç',
   switchToLight: 'Açık temaya geç',
@@ -136,11 +136,11 @@ const TR: UIStrings = {
   progressBarAria: 'Konu tamamlama oranı',
   chapterPracticeLink: 'Bölüm Tekrarlama Soruları',
   generalQuizTitle: 'Genel Tekrar Testleri',
-  footerAuthor: 'Kalkülüs Rehberi · Dovlet Mommadov tarafından hazırlandı',
+  footerAuthor: 'Kalkülüs Rehber · Dovlet Mommadov tarafından hazırlandı',
   footerStorage:
     'İlerleme verileriniz yalnızca kendi cihazınızın tarayıcı hafızasında saklanır; dışarıya veri gönderilmez.',
 
-  homeTitle: 'Kalkülüs Rehberi',
+  homeTitle: 'Kalkülüs Rehber',
   homeSubtitle:
     'Genel Matematik 1 dersinin Önbilgiler, Fonksiyonlar, Limit ve Süreklilik ile Türev bölümlerini baştan sona, nedenlerini açıklayarak ve hiçbir ara adımı atlamadan anlatan çalışma defteri. Her konuda grafikler, en az 2 çözümlü örnek, en az 3 kendini dene sorusu ve video kaynakları bulunur.',
   continueBtn: 'Kaldığın Yerden Devam Et',
@@ -271,7 +271,7 @@ const EN: UIStrings = {
   progressBarAria: 'Topic completion rate',
   chapterPracticeLink: 'Chapter Review Questions',
   generalQuizTitle: 'General Review Tests',
-  footerAuthor: 'Calculus Guide (Kalkülüs Rehberi) · Created by Dovlet Mommadov',
+  footerAuthor: 'Calculus Guide (Kalkülüs Rehber) · Created by Dovlet Mommadov',
   footerStorage:
     'Your progress is stored only in your device’s browser storage; no data is transmitted externally.',
 
