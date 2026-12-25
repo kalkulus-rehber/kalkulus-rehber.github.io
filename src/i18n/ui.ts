@@ -136,7 +136,7 @@ const TR: UIStrings = {
   progressBarAria: 'Konu tamamlama oranı',
   chapterPracticeLink: 'Bölüm Tekrarlama Soruları',
   generalQuizTitle: 'Genel Tekrar Testleri',
-  footerAuthor: 'Kalkülüs Rehber · Dovlet Mommadov tarafından hazırlandı',
+  footerAuthor: 'Kalkülüs Rehber',
   footerStorage:
     'İlerleme verileriniz yalnızca kendi cihazınızın tarayıcı hafızasında saklanır; dışarıya veri gönderilmez.',
 
@@ -271,7 +271,7 @@ const EN: UIStrings = {
   progressBarAria: 'Topic completion rate',
   chapterPracticeLink: 'Chapter Review Questions',
   generalQuizTitle: 'General Review Tests',
-  footerAuthor: 'Calculus Guide (Kalkülüs Rehber) · Created by Dovlet Mommadov',
+  footerAuthor: 'Calculus Guide (Kalkülüs Rehber)',
   footerStorage:
     'Your progress is stored only in your device’s browser storage; no data is transmitted externally.',
 
